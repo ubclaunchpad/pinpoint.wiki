@@ -1,3 +1,7 @@
+- [User Stores](#user-stories)
+- [Minimum Viable Product](#minimum-viable-product)
+- [Stretch Goals](#stretch-goals)
+
 # User Stories
 
 A club or hackathon administrator who needs to manage and assess a large number of applicants through multiple "events" (e.g. application, resume screen, and interview) for an "application period".
