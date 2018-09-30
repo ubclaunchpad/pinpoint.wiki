@@ -53,3 +53,10 @@ Consists of:
   - send emails to all `applicants` in a result set
 - drag and drop to reorder, which adjusts a hidden internal ranking score to the relevant `applicants`
 - pull up all data the club has about an applicant
+
+# Stretch Goals
+
+- Scheduling features
+- Security log
+- Data export
+- Deletion protection for clubs
