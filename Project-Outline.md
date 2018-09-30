@@ -31,6 +31,10 @@ Consists of:
   - links
   - enums (options, can be used to set `tags` on participating `applicants`)
 - `events` should be able to set `tags` on participating `applicants`
+- an `event` can be either `external` (for applicants to use) or `internal` (for `admins` to use to fill data about an applicant) - for example:
+  - external form for club application
+  - internal form for application review
+  - internal form for interview
 
 ### Applicants
 
@@ -45,7 +49,7 @@ Consists of:
 
 ### Data and Query
 
-- find and order `applicants` based on conditions (`event` datapoints)
+- find and order `applicants` based on conditions (`event` datapoints, `tags`, etc.)
   - send emails to all `applicants` in a result set
 - drag and drop to reorder, which adjusts a hidden internal ranking score to the relevant `applicants`
 - pull up all data the club has about an applicant
