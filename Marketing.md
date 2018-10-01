@@ -1,2 +1,0 @@
-- https://www.indiehackers.com/
-- https://www.producthunt.com/
