@@ -15,6 +15,7 @@ Two Golang services, interacting with each other over gRPC:
   - [Pointers](https://www.golang-book.com/books/intro/8)
   - [Structs & Interfaces](https://www.golang-book.com/books/intro/9)
   - [Packages](https://www.golang-book.com/books/intro/11)
+  - [Examples](https://gobyexample.com/) - lots of great short snippets here
 - **DynamoDB**
   - [Guide & Overview](https://github.com/open-guides/og-aws#dynamodb)
 - **gRPC**
