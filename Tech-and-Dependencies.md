@@ -1,0 +1,26 @@
+### Backend
+
+Two Golang services, interacting with each other over gRPC:
+- `core`, a gRPC server that handles the vast majority of application logic (including databases, sending emails, etc.)
+- `gateway`, an HTTP RESTful API service that handles simple authentication and exposes `core` functionality
+
+### Frontend
+
+- `frontend`, a ReactJS web application
+- `client`, a JavaScript client library for the Pinpoint `gateway`
+
+# Resources
+
+- **Golang**
+  - [Pointers](https://www.golang-book.com/books/intro/8)
+  - [Structs & Interfaces](https://www.golang-book.com/books/intro/9)
+  - [Packages](https://www.golang-book.com/books/intro/11)
+- **DynamoDB**
+  - [Guide & Overview](https://github.com/open-guides/og-aws#dynamodb)
+- **gRPC**
+  - [Intro](https://grpc.io/docs/tutorials/basic/go.html)
+- **JavaScript**
+  - [Intro to ES6](https://medium.com/sons-of-javascript/javascript-an-introduction-to-es6-1819d0d89a0f)
+  - [Destructuring](https://hacks.mozilla.org/2015/05/es6-in-depth-destructuring/)
+- **ReactJS** 
+  - [Tutorial](https://reactjs.org/tutorial/tutorial.html)
