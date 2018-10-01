@@ -18,6 +18,7 @@ Two Golang services, interacting with each other over gRPC:
   - [Examples](https://gobyexample.com/) - lots of great short snippets here
 - **DynamoDB**
   - [Guide & Overview](https://github.com/open-guides/og-aws#dynamodb)
+  - [Best Practices](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.html)
 - **gRPC**
   - [Intro](https://grpc.io/docs/tutorials/basic/go.html)
 - **JavaScript**
