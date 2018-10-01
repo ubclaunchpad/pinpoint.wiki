@@ -1,4 +1,4 @@
-- [User Stores](#user-stories)
+- [User Stories](#user-stories)
 - [Minimum Viable Product](#minimum-viable-product)
 - [Stretch Goals](#stretch-goals)
 
