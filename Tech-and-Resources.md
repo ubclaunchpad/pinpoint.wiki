@@ -13,8 +13,11 @@ Two Golang services, interacting with each other over gRPC:
 
 - **Golang**
   - [Pointers](https://www.golang-book.com/books/intro/8)
+    - [Go, Stack, and Heap](https://stackoverflow.com/questions/10866195/stack-vs-heap-allocation-of-structs-in-go-and-how-they-relate-to-garbage-collec)
+  - [Data in Go](https://golang.org/doc/effective_go.html?#data)
   - [Structs & Interfaces](https://www.golang-book.com/books/intro/9)
   - [Packages](https://www.golang-book.com/books/intro/11)
+  - [Concurrency](https://golang.org/doc/effective_go.html?#concurrency)
   - [Examples](https://gobyexample.com/) - lots of great short snippets here
 - **DynamoDB**
   - [Guide & Overview](https://github.com/open-guides/og-aws#dynamodb)
