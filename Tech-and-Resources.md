@@ -24,6 +24,7 @@ Two Golang services, interacting with each other over gRPC:
   - [Best Practices](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.html)
 - **gRPC**
   - [Intro](https://grpc.io/docs/tutorials/basic/go.html)
+  - [Service Definitions with Protobuf](https://grpc.io/docs/guides/concepts.html#service-definition)
 - **JavaScript**
   - [Intro to ES6](https://medium.com/sons-of-javascript/javascript-an-introduction-to-es6-1819d0d89a0f)
   - [Destructuring](https://hacks.mozilla.org/2015/05/es6-in-depth-destructuring/)
