@@ -22,7 +22,7 @@ Two Golang services, interacting with each other over gRPC:
 - **DynamoDB**
   - [Guide & Overview](https://github.com/open-guides/og-aws#dynamodb)
   - [Best Practices](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.html)
-- **gRPC**
+- **gRPC** - gRPC is a RPC framework. RPC stands for "Remote Procedure Call".
   - [Intro](https://grpc.io/docs/tutorials/basic/go.html)
   - [Service Definitions with Protobuf](https://grpc.io/docs/guides/concepts.html#service-definition)
 - **JavaScript**
