@@ -2,7 +2,7 @@
 
 Two Golang services, interacting with each other over gRPC:
 - `core`, a gRPC server that handles the vast majority of application logic (including databases, sending emails, etc.)
-- `gateway`, an HTTP RESTful API service that handles simple authentication and exposes `core` functionality
+- `gateway`, an HTTP RESTful API service that handles simple authentication and exposes `core` functionality. It does this by communicating with `core` over the gRPC interface it offers.
 
 ### Frontend
 
