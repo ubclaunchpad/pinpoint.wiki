@@ -29,6 +29,7 @@ This split allows us to focus on building the functional components of Pinpoint 
   - [Remote Procedure Call](https://web.cs.wpi.edu/~cs4514/b98/week8-rpc/week8-rpc.html)
   - [Intro to gRPC](https://grpc.io/docs/tutorials/basic/go.html)
   - [Service Definitions with Protobuf](https://grpc.io/docs/guides/concepts.html#service-definition)
+  - [Protocol Buffers](https://en.wikipedia.org/wiki/Protocol_Buffers)
 - **JavaScript**
   - [Intro to ES6](https://medium.com/sons-of-javascript/javascript-an-introduction-to-es6-1819d0d89a0f)
   - [Destructuring](https://hacks.mozilla.org/2015/05/es6-in-depth-destructuring/)
