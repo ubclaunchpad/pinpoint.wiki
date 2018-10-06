@@ -26,6 +26,7 @@ This split allows us to focus on building the functional components of Pinpoint 
   - [Guide & Overview](https://github.com/open-guides/og-aws#dynamodb)
   - [Best Practices](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.html)
 - **gRPC** - gRPC is a RPC framework. RPC stands for "Remote Procedure Call".
+  - [Remote Procedure Call](https://web.cs.wpi.edu/~cs4514/b98/week8-rpc/week8-rpc.html)
   - [Intro](https://grpc.io/docs/tutorials/basic/go.html)
   - [Service Definitions with Protobuf](https://grpc.io/docs/guides/concepts.html#service-definition)
 - **JavaScript**
