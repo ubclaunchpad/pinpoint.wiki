@@ -64,3 +64,4 @@ Consists of:
 - Security log
 - Data export
 - Deletion protection for clubs
+- Dashboard
