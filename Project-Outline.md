@@ -1,6 +1,7 @@
 - [User Stories](#user-stories)
 - [Minimum Viable Product](#minimum-viable-product)
 - [Stretch Goals](#stretch-goals)
+- [Design](#design)
 
 # User Stories
 
@@ -65,3 +66,7 @@ Consists of:
 - Data export
 - Deletion protection for clubs
 - Dashboard
+
+# Design
+
+- [Document](https://docs.google.com/document/d/1aK4C_94sC538cSvhyDhib-dPnGoK4_9-1EaYerz4RUo/edit)
