@@ -21,7 +21,7 @@ Each club will have a separate table attributed to it. This will contain:
 
 To start up a local DynamoDB instance, make sure you have Docker and docker-compose installed and run:
 
-```
+```sh
 $> make testenv
 ```
 
