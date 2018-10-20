@@ -1,5 +1,22 @@
 Pinpoint's primary database is [AWS DynamoDB](https://aws.amazon.com/dynamodb/), a managed non-relational database by Amazon.
 
+# Schema
+
+The plan is to have a primary table for the Pinpoint application, and a separate table for each club.
+
+The primary table, tentatively named `ClubsAndUsers`, will contain:
+
+- users
+- clubs
+- event templates
+
+Each club will have a separate table attributed to it. This will contain:
+
+- applicants
+- data from events (associated to applicants)
+- tag definitions
+- tags (associated to applicants)
+
 # Development
 
 To start up a local DynamoDB instance, make sure you have Docker and docker-compose installed and run:
