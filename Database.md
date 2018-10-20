@@ -1,3 +1,17 @@
+Pinpoint's primary database is [AWS DynamoDB](https://aws.amazon.com/dynamodb/), a managed non-relational database by Amazon.
+
+# Development
+
+To start up a local DynamoDB instance, make sure you have Docker and docker-compose installed and run:
+
+```
+$> make testenv
+```
+
+The DynamoDB API will be available at `http://localhost:8000`.
+
+## DynamoDB Shell
+
 Local DynamoDB provides a JavaScript Shell to interact with DynamoDB. Once you have a local instance running, go to [localhost:8000/shell/](http://localhost:8000/shell/).
 
 The shell also provides API templates for different kinds of functions and queries. Click on this button to switch to API templates view:
