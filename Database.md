@@ -17,6 +17,8 @@ Each club will have a separate table attributed to it. This will contain:
 - tag definitions
 - tags (associated to applicants)
 
+Some more details about the database schema design can be found in [#12](https://github.com/ubclaunchpad/pinpoint/issues/12) and its corresponding PR [#58](https://github.com/ubclaunchpad/pinpoint/pull/58)
+
 # Development
 
 To start up a local DynamoDB instance, make sure you have Docker and docker-compose installed and run:
