@@ -69,4 +69,4 @@ Consists of:
 
 # Design
 
-- [Document](https://docs.google.com/document/d/1aK4C_94sC538cSvhyDhib-dPnGoK4_9-1EaYerz4RUo/edit)
+- [Figma](https://www.figma.com/file/CTaCig2GBm6Tn6qvpA5nl32x/Pinpoint)
