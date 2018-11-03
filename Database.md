@@ -32,7 +32,6 @@ structure (example) (what the user fills in here will go into the applicant exam
 {
   name: application_form
   fields: {
-    email: { type: email_id }
     position:  {
       type: enum
       values: [position_a, position_b, position_c]
