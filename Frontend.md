@@ -8,8 +8,8 @@ pinpoint.com/me/clubs
 pinpoint.com/me/...
 
 # club paths - public
-pinpoint.com/${CLUBNAME}
-pinpoint.com/${CLUBNAME}/forms/${PERIOD_ID}
+pinpoint.com/${CLUBNAME} # show period create and club management links for logged in users
+pinpoint.com/${CLUBNAME}/forms/${PERIOD_ID} # show event create for logged in users
 pinpoint.com/${CLUBNAME}/forms/${PERIOD_ID}/${EVENT_ID} # this could be require login or not
 
 # club paths - requires exec login
