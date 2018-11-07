@@ -35,3 +35,7 @@ This split allows us to focus on building the functional components of Pinpoint 
   - [Destructuring](https://hacks.mozilla.org/2015/05/es6-in-depth-destructuring/)
 - **ReactJS** 
   - [Tutorial](https://reactjs.org/tutorial/tutorial.html)
+- **SCSS/SASS**
+  - [Example Usage](https://github.com/nwplus/nwhacks2019/tree/master/web)
+  - [Official Intro](https://sass-lang.com/guide)
+  - [Flexbox Cheatsheet](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
