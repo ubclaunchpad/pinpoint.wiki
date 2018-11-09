@@ -84,7 +84,7 @@ To start up a local DynamoDB instance, make sure you have Docker and docker-comp
 $> make testenv
 ```
 
-The DynamoDB API will be available at `http://localhost:8000`.
+The DynamoDB API will be available at `http://localhost:8000`. Alternatively, you can try out [dynamon](https://github.com/deptno/dynamon), a GUI client for DynamoDB.
 
 ## DynamoDB Shell
 
