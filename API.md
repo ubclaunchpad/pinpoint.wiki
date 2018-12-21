@@ -1,12 +1,12 @@
 ```
-/status
+api.pinpoint.com/status
 
-/user
+api.pinpoint.com/user
 - /login
 - /create
 - /verify
 
-/club
+api.pinpoint.com/club
 - /create
 - /event
   - /create
